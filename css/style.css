@@ -1,7 +1,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; font-family: Tahoma, Arial, sans-serif; background-color: #f5f1e8; color: #1c2540; line-height: 1.7; }
 img { max-width: 100%; height: auto; }
-main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+main { max-width: 90%; margin: 0 auto; padding: 1.25rem; }
 h1, h2 { color: #2d4090; }
 
 header { background-color: #2d4090; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
@@ -12,7 +12,7 @@ nav a:hover, nav a.active { background-color: #8fc3e8; color: #1c2540; }
 
 .hero { background-color: #2d4090; color: white; text-align: center; padding: 50px 20px; border-radius: 16px; }
 .hero h1 { color: white; }
-.hero p { font-size: 20px; margin: 8px 0; }
+.hero p { font-size: 1.25rem; margin: 8px 0; }
 a.btn { display: inline-block; margin-top: 10px; padding: 10px 24px; background-color: #8fc3e8; color: #1c2540; text-decoration: none; font-weight: bold; border-radius: 20px; }
 a.btn:hover { background-color: white; }
 
@@ -26,7 +26,7 @@ a.btn:hover { background-color: white; }
 .filters button { padding: 8px 16px; border: 2px solid #2d4090; background-color: white; color: #2d4090; border-radius: 20px; font-family: inherit; cursor: pointer; }
 .filters button:hover { background-color: #2d4090; color: white; }
 table { border-collapse: collapse; width: 100%; background-color: white; margin-bottom: 20px; }
-caption { font-weight: bold; font-size: 18px; padding: 8px; color: #2d4090; }
+caption { font-weight: bold; font-size: 1.125rem; padding: 8px; color: #2d4090; }
 th, td { border: 1px solid #8fc3e8; padding: 8px; text-align: right; }
 th { background-color: #2d4090; color: white; }
 
