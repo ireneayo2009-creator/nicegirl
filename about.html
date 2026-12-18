@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نايس كيرل | من نحن</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="images/logo.jpg" alt="الصفحة الرئيسية لنايس كيرل" width="70" height="70"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html" class="active">من نحن</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h1>من نحن</h1>
+      <img src="images/about.jpg" alt="منتجات نايس كيرل: فواكه باللبن ولبن مثلج وسموذي" width="400" height="711">
+      <p>نايس كيرل وكالة ماليزية عندها أكثر من 1500 فرع حول العالم، وتقدم منتجات الألبان والمشروبات الصحية المنكهة.</p>
+      <p>دخلت للعراق وأول فرع إلها بكربلاء، واليوم تتواجد في كربلاء والحلة والناصرية والبصرة وبغداد.</p>
+      <p>أوقات الدوام: من التاسعة صباحاً إلى الثانية بعد منتصف الليل.</p>
+    </section>
+    <section>
+      <h2>المنيو</h2>
+      <p>اختار نوع المنتج:</p>
+      <div class="filters">
+        <button id="btn-all" type="button">الكل</button>
+        <button id="btn-frozen" type="button">اللبن المثلج</button>
+        <button id="btn-fruits" type="button">الفواكه باللبن</button>
+        <button id="btn-smoothie" type="button">السموذي</button>
+        <button id="btn-matcha" type="button">الماتشا</button>
+        <button id="btn-tea" type="button">شاي الفواكه</button>
+      </div>
+      <section id="frozen">
+        <table>
+          <caption>اللبن المثلج</caption>
+          <thead><tr><th scope="col">المنتج</th><th scope="col">السعر (د.ع)</th></tr></thead>
+          <tbody>
+            <tr><td>لبن مثلج ميني (للأطفال)</td><td>2,750</td></tr>
+            <tr><td>لبن مثلج صغير</td><td>3,750</td></tr>
+            <tr><td>لبن مثلج وسط</td><td>5,000</td></tr>
+            <tr><td>لبن مثلج كبير</td><td>6,000</td></tr>
+            <tr><td>لبن مثلج سبيشل</td><td>8,750</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="fruits">
+        <table>
+          <caption>الفواكه باللبن</caption>
+          <thead><tr><th scope="col">المنتج</th><th scope="col">السعر (د.ع)</th></tr></thead>
+          <tbody>
+            <tr><td>فواكه باللبن صغير</td><td>4,000</td></tr>
+            <tr><td>فواكه باللبن وسط</td><td>5,500</td></tr>
+            <tr><td>فواكه باللبن كبير</td><td>8,750</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="smoothie">
+        <table>
+          <caption>السموذي باللبن</caption>
+          <thead><tr><th scope="col">المنتج</th><th scope="col">السعر (د.ع)</th></tr></thead>
+          <tbody>
+            <tr><td>سموذي ديلايت العنب</td><td>4,500</td></tr>
+            <tr><td>سموذي الفراولة البرية</td><td>4,750</td></tr>
+            <tr><td>سموذي افوكادو باللبن</td><td>5,000</td></tr>
+            <tr><td>سموذي سبيستون مانجو وجوز الهند</td><td>5,000</td></tr>
+            <tr><td>سموذي افوكادو وجوز الهند</td><td>5,500</td></tr>
+            <tr><td>سموذي الزمرد الاحمر</td><td>5,500</td></tr>
+            <tr><td>سموذي الخوخ</td><td>5,500</td></tr>
+            <tr><td>سموذي التوت</td><td>6,000</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="matcha">
+        <table>
+          <caption>الماتشا</caption>
+          <thead><tr><th scope="col">المنتج</th><th scope="col">السعر (د.ع)</th></tr></thead>
+          <tbody>
+            <tr><td>ماتشا لاتيه</td><td>5,000</td></tr>
+            <tr><td>كوكو ماتشا لاتيه</td><td>6,500</td></tr>
+            <tr><td>ماتشا فراولة</td><td>5,500</td></tr>
+            <tr><td>ماتشا جوافة</td><td>5,500</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="tea">
+        <table>
+          <caption>شاي الفواكه المثلج</caption>
+          <thead><tr><th scope="col">المنتج</th><th scope="col">السعر (د.ع)</th></tr></thead>
+          <tbody>
+            <tr><td>شاي الليمون المثلج</td><td>2,500</td></tr>
+            <tr><td>شاي الخوخ الحليبي</td><td>3,500</td></tr>
+            <tr><td>شاي الرمان المثلج</td><td>3,500</td></tr>
+            <tr><td>شاي العنب المثلج</td><td>2,750</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <p><small>الأسعار حسب تطبيق التوصيل وقد تختلف قليلاً بالفرع.</small></p>
+    </section>
+  </main>
+  <footer>
+    <p>نايس كيرل | فرع الحلة - شارع 40 مقابل جواهر مول</p>
+    <p class="social">
+      <a href="https://wa.me/9647771001104" target="_blank" rel="noopener">واتساب</a>
+      <a href="https://www.instagram.com/nicegirl.iq/" target="_blank" rel="noopener">انستغرام</a>
+    </p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
