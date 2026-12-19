@@ -21,6 +21,9 @@ a.btn:hover { background-color: white; }
 .card { background-color: white; padding: 12px; border: 2px solid #8fc3e8; border-radius: 12px; text-align: center; }
 .card h3 { color: #2d4090; margin: 8px 0 0; }
 
+.card h4 { color: #2d4090; margin: 8px 0 0; }
+.price { font-weight: bold; color: #2d4090; margin: 4px 0 0; }
+section h3 { color: #2d4090; }
 
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0; }
 .filters button { padding: 8px 16px; border: 2px solid #2d4090; background-color: white; color: #2d4090; border-radius: 20px; font-family: inherit; cursor: pointer; }
